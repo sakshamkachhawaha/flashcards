@@ -2,6 +2,10 @@
 
 A simple, friendly flashcards app built with React and Vite.
 
+Project roadmap:
+
+https://roadmap.sh/projects/flash-cards
+
 This project is meant to help you review and remember key concepts by flipping through bite-sized cards. It keeps the interface clean, adds progress tracking, and is easy to extend with more cards or decks.
 
 ## What this app does
