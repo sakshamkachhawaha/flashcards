@@ -1,16 +1,39 @@
-# React + Vite
+# Flashcards
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple, friendly flashcards app built with React and Vite.
 
-Currently, two official plugins are available:
+This project is meant to help you review and remember key concepts by flipping through bite-sized cards. It keeps the interface clean, adds progress tracking, and is easy to extend with more cards or decks.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## What this app does
 
-## React Compiler
+- Shows one flashcard at a time
+- Lets you move through cards quickly
+- Tracks your progress as you study
+- Can be adapted to any topic or deck of cards
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Why it’s useful
 
-## Expanding the ESLint configuration
+This app is great for practicing vocabulary, learning facts, or reviewing study material in a low-pressure way. It’s also a nice little starter project for learning React with Vite.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Live demo
+
+Try it live here:
+
+https://flashcards-brown-seven.vercel.app
+
+## Getting started
+
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Start the app in development mode:
+   ```bash
+   npm run dev
+   ```
+3. Open the link shown in the terminal to start studying.
+
+## Customize it
+
+You can add your own cards by editing `src/data/flashcards.json`, or build new study modes in `src/components`.
+
